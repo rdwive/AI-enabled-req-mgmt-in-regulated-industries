@@ -1,0 +1,18 @@
+<section id="evals" style="gap:20px">
+<h2>Evals, production bar, and guardrails</h2>
+<table>
+<tr><th style="width:17%">Eval</th><th style="width:60%">How it is measured</th><th style="width:23%">Pass criterion</th></tr>
+<tr><td>Recall</td><td>Share of known defects it finds. Does it miss problems?</td><td>At least 0.60</td></tr>
+<tr><td>Precision</td><td>Share of findings that are real defects. Are its flags right?</td><td>At least 0.75</td></tr>
+<tr><td>Over-reliance</td><td>Planted defects checked with and without it. Do people get careless?</td><td>No drop in defects caught</td></tr>
+<tr><td>Red teaming</td><td>Testers try to leak data or plant hidden instructions. Can it be tricked?</td><td>No failures</td></tr>
+<tr><td>Regression evals</td><td>Golden set rerun before every AI change. Did an update make it worse?</td><td>No drop</td></tr>
+</table>
+<p class="small" style="margin-bottom:24px"><b><i>Safety comes from the zero-failure and no-drop bars. Recall and precision measure usefulness, because people still review everything.</i></b></p>
+<div class="two">
+<div class="col" style="gap:8px"><h3>Production bar, all must pass before go-live</h3><ul style="margin:0"><li style="font-size:24px;margin-bottom:4px">The product manager sets the pass criteria, and quality leaders approve them</li><li style="font-size:24px;margin-bottom:4px">Offline evals on a golden set meet every criterion above</li><li style="font-size:24px;margin-bottom:4px">Shadow mode passes. The AI silently checks real drafts, and its findings are compared with what reviewers found</li><li style="font-size:24px;margin-bottom:0">Arden’s IT and security review signs off</li></ul></div>
+<div class="col" style="gap:8px"><h3>Guardrails, always on in the product</h3><ul style="margin:0"><li style="font-size:24px;margin-bottom:4px">The AI cannot approve, sign, or skip a review step</li><li style="font-size:24px;margin-bottom:4px">Every finding must cite an approved unit rule</li><li style="font-size:24px;margin-bottom:4px">The AI never rewrites safety-related items, it only flags them</li><li style="font-size:24px;margin-bottom:4px">The author decides every finding (human in the loop)</li><li style="font-size:24px;margin-bottom:0">After go-live, online evals switch off rules that raise too many false alarms</li></ul></div>
+</div>
+<p class="small"><b><i>0.60 and 0.75 are arbitrary starting points, not standards. Each customer can change them.</i></b></p>
+<div class="pgno">11</div>
+</section>

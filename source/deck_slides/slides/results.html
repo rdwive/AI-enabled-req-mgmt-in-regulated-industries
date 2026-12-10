@@ -1,0 +1,20 @@
+<section id="results" style="gap:20px">
+<h2>Giving the AI each unit’s rules cut false alarms from 25 to 6</h2>
+<p class="small" style="margin-top:-8px"><b>Assumption tested.</b> AI that knows each unit’s rules raises fewer false alarms than generic AI. I built a working test, not a mockup, because false alarms are the largest risk. Both ran the same AI model on the same 40 requirements.</p>
+<div class="two" style="gap:40px">
+<p style="font-size:26px;line-height:1.35;background:#eef2f3;padding:12px 20px"><b>Generic AI</b> got only general advice on writing good requirements, like most AI writing tools.</p>
+<p style="font-size:26px;line-height:1.35;background:#e0edef;padding:12px 20px"><b>Process-aware AI</b> also got each unit’s approved rules and glossary. This is the proposed product.</p>
+</div>
+<h3>Planted problems caught (recall). <span style="font-size:24px;font-weight:400;color:#4b6068">Generic AI missed the same two problems every time, and both depended on a unit rule.</span></h3>
+<div class="bars" style="grid-template-columns:320px 900px 400px">
+<p>Generic AI</p><div><div class="bar gen" style="width:792px"></div></div><p class="num">88% (42 of 48)</p>
+<p>Process-aware AI</p><div><div class="bar" style="width:900px"></div></div><p class="num">100% (48 of 48)</p>
+</div>
+<h3>Flags that were right (precision). <span style="font-size:24px;font-weight:400;color:#4b6068">Generic AI flagged requirements unit rules allow. Engineers value precision, and it drives adoption.</span></h3>
+<div class="bars" style="grid-template-columns:320px 900px 400px">
+<p>Generic AI</p><div><div class="bar gen" style="width:592px"></div></div><p class="num">48 of 73 (25 false)</p>
+<p>Process-aware AI</p><div><div class="bar" style="width:810px"></div></div><p class="num">54 of 60 (6 false)</p>
+</div>
+<p class="small" style="margin-top:34px">Totals over 3 runs of each method. 40 requirements from two connected-device units, with 16 planted problems in 18 requirements, answer key locked first. Two clinical time limits went to a qualified person. A perfect score means the test is too easy. <b>Next,</b> real past Arden reviews. Built with Claude Code, tested with Claude Sonnet 5.5.</p>
+<div class="pgno">8</div>
+</section>

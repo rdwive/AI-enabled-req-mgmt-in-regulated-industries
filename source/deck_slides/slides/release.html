@@ -1,0 +1,18 @@
+<section id="release" style="gap:36px">
+<h2>What the AI needs, and what the first release includes</h2>
+<div style="display:grid;grid-template-columns:38% 1fr;gap:64px">
+<div class="col" style="gap:10px"><h3>What the AI needs</h3>
+<ul style="margin:0"><li style="font-size:26px;margin-bottom:8px">The draft requirements sent to review</li><li style="font-size:26px;margin-bottom:8px">The unit’s approved rules, template, and glossary</li><li style="font-size:26px;margin-bottom:8px">The rest of the requirements in the same review, so it can spot two that contradict each other</li><li style="font-size:26px;margin-bottom:0">The engineer’s own XYZ Req Corp permissions. It can read only the projects and requirements that engineer is allowed to open, so it cannot show them restricted content</li></ul>
+<p class="small" style="margin-top:12px"><b><i>It does not need data from other tools or any patient data.</i></b></p></div>
+<div class="col" style="gap:10px"><h3>First release</h3>
+<table style="font-size:24px">
+<tr><th style="width:50%">Included</th><th style="width:50%">Excluded</th></tr>
+<tr><td>Rule-based checks, without AI, that required fields are filled and required links exist</td><td>Data from Jira, Azure DevOps, suppliers, or the quality system</td></tr>
+<tr><td>AI checks of draft requirements for unclear, incomplete, or conflicting wording</td><td>AI-suggested rewrites of safety-related requirements</td></tr>
+<tr><td>Each unit’s own rules, template, and glossary, set up as configuration</td><td>AI approving requirements, giving an overall score, or blocking a draft from review until every finding is fixed</td></tr>
+<tr><td>A saved record of each AI finding and the engineer’s decision on it</td><td>Telling anyone a requirement is compliant with regulations. Only people decide that.</td></tr>
+<tr><td>A clear warning when a check could not finish, so no one assumes it passed</td><td>Checking or changing requirements that are already approved</td></tr>
+</table></div>
+</div>
+<div class="pgno">7</div>
+</section>

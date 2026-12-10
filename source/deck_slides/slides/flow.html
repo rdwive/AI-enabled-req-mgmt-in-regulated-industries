@@ -1,0 +1,16 @@
+<section id="flow" style="gap:36px">
+<h2>How it fits into today’s work</h2>
+<div class="steps">
+<div class="step person"><p class="who">Engineer</p><h3>Starts a review</h3><p>Selects draft requirements, as today.</p></div>
+<div class="step"><p class="who">Fixed rules</p><h3>Check the basics</h3><p>Required fields and links.</p></div>
+<div class="step"><p class="who">AI</p><h3>Reads the wording</h3><p>Unclear, incomplete, or conflicting text. Each finding cites a rule.</p></div>
+<div class="step person"><p class="who">Engineer<br>(Human in the loop)</p><h3>Decides</h3><p>Edits or dismisses each finding. XYZ Req Corp records it.</p></div>
+<div class="step person"><p class="who">Reviewers<br>(Human in the loop)</p><h3>Review and approve</h3><p>The normal process, with no step removed.</p></div>
+</div>
+<div class="two">
+<div class="col"><h3>The AI never</h3><ul style="margin:0"><li style="margin-bottom:6px">Approves, blocks, or scores a requirement as ready</li><li style="margin-bottom:0">Rewrites safety-related items</li></ul></div>
+<div class="col"><h3>Live demo</h3><p><a href="https://claude.ai/artifact/M6aNpVrLsM5jKAGNB5u7Jv">Open the prototype</a></p></div>
+</div>
+<div class="col" style="gap:6px"><h3>Trade-offs, what I give up and why</h3><ul style="margin:0"><li style="font-size:24px;margin-bottom:4px"><b>Warn, don’t block.</b> I give up a hard gate so engineers keep using the check. The formal review still catches what is left.</li><li style="font-size:24px;margin-bottom:4px"><b>Unit rules take setup time.</b> Writing each unit’s rules takes effort, but it cuts false alarms caused by the AI not knowing those rules.</li><li style="font-size:24px;margin-bottom:0"><b>No AI rewrites of safety-related items.</b> I give up the time AI rewrites would save so the AI can never put an error into a safety requirement.</li></ul></div>
+<div class="pgno">6</div>
+</section>

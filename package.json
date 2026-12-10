@@ -1,0 +1,6 @@
+{
+  "name": "ai-enabled-req-mgmt-in-regulated-industries",
+  "private": true,
+  "description": "Product case study: an AI review readiness check for requirements in regulated industries",
+  "dependencies": { "docx": "^9.0.0" }
+}
