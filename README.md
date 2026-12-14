@@ -2,6 +2,8 @@
 
 A product case study by Ram Dwivedi: an AI **review readiness check** that helps engineers at a medical device company find requirement problems before a formal design review starts, while keeping every decision human, attributable, and auditable.
 
+**[Try the prototype](https://rdwive.github.io/AI-enabled-req-mgmt-in-regulated-industries/)** (opens in your browser, no sign-in needed)
+
 All companies and data are fictional. "XYZ Req Corp" is a fictional maker of requirements management tools ("XYZ Req"), and "Arden Medical Systems" is a fictional maker of connected medical devices. All requirements data is synthetic.
 
 ## The problem
@@ -32,7 +34,8 @@ Generic AI missed the same two problems every time, and both depended on a unit 
 
 | File | What it is |
 |---|---|
-| `Review Readiness Check.html` | The working prototype. Download it and open it in Chrome or Edge. It works offline with recorded results; the "Try your own" live check needs Claude. |
+| `Review Readiness Check.html` | The working prototype. [Open it online](https://rdwive.github.io/AI-enabled-req-mgmt-in-regulated-industries/), or download it and open it in Chrome or Edge. It works offline with recorded results; the "Try your own" live check needs Claude. |
+| `index.html` | A copy of the prototype, so the online link opens it directly. |
 | `Ram Dwivedi_AI Review Readiness.pdf` / `.docx` | Product memo: problem choice, proposal, validation and pilot plan, evals and guardrails, commercial case |
 | `Ram Dwivedi_AI Review Readiness Deck.pdf` / `.pptx` | Presentation deck, 18 slides |
 | `Ram Dwivedi_AI Review Readiness Brief Coverage.pdf` / `.docx` | Checklist mapping every question in the exercise brief to where it is answered |
